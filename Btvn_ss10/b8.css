@@ -1,0 +1,152 @@
+* {
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    height: 100px;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    font-size: 32px;
+    color: #D4AF37;
+}
+
+header nav a {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+.bg-img {
+    height: 600px;
+    position: relative;
+}
+
+.text {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 2;
+}
+
+.bg-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+img::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.bg-img::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.text h2 {
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+.text p {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 40px;
+}
+
+.text a {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #D4AF37;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    padding: 20px 30px;
+    font-weight: bold;
+}
+
+.bg-card {
+    height: 751.59px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.bg-card p {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hr {
+    width: 100px;
+    height: 4px;
+    background-color: #D4AF37;
+    border-radius: 2px;
+    margin: 10px auto 50px;
+}
+
+.card {
+    width: 1300px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+}
+
+.img {
+    width: 300.25px;
+    border-radius: 20px;
+}
+
+.bg-thongtin {
+    height: 453.38px;
+    background-color: #1E1E1E;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+
+.bg-thongtin h2 {
+    color: #D4AF37;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.bg-thongtin p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    width: 889.14px;
+    color: white;
+    font-size: 18px;
+}
+
+footer {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 88.5px;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+
+
+
